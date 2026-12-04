@@ -16,7 +16,7 @@
 | 页面 | 内容 |
 |---|---|
 | [[世界观]] | 原始框架 · 五条元基 · 宪法—法律—桥 三级栈 · 现实基线 R1–R5 |
-| [[玩法机制]] | demo 运行方式 · 开局三屏 · 成长与生存 · 纪元预演 |
+| [[玩法机制]] | demo 运行方式 · 开局四屏 · 成长与生存 · 纪元预演 |
 | [[FAQ]] | 与二视角仓库的关系 · 依赖 · "结构性真实"是什么 · 镜像 |
 
 **外部入口**
@@ -36,6 +36,23 @@ python demo/virtual_world.py    # 社会仿真演示（60×60 网格，30 个智
 ```
 
 无头 + 审计：`python demo/virtual_world.py --headless --ticks 100 --audit`
+
+---
+
+## ✦ 开局四屏
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/wiki/nohn3043-arch/Second-Reality/images/ui_era.png" width="100%" alt="选择历史纪元"><br><sub>① 纪元星图 · 从哪个纪元切入</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/wiki/nohn3043-arch/Second-Reality/images/ui_gender.png" width="100%" alt="选择性别"><br><sub>② 性别 · 形象贯穿整个世界</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/wiki/nohn3043-arch/Second-Reality/images/ui_birth.png" width="100%" alt="降生抽签"><br><sub>③ 降生抽签 · 职阶 + 魔力特性</sub></td>
+    <td width="50%" align="center"><img src="https://raw.githubusercontent.com/wiki/nohn3043-arch/Second-Reality/images/ui_route.png" width="100%" alt="选择路线"><br><sub>④ 路线 · 法师 / 剑士只是起手侧重</sub></td>
+  </tr>
+</table>
+
+截图由 `demo/virtual_world.py` 的 `render_ui_previews()` 直接生成，与当前 demo 同源；机制细节见 [[玩法机制]]。
 
 ---
 
